@@ -1,4 +1,4 @@
-package com.lightday.classes;
+package com.lightday.devices;
 
 import java.io.File;
 import java.lang.management.ManagementFactory;

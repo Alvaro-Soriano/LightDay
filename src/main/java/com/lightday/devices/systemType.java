@@ -1,4 +1,4 @@
-package com.lightday.classes;
+package com.lightday.devices;
 
 public enum systemType {
     

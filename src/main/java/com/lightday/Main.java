@@ -2,9 +2,9 @@ package com.lightday;
 
 
 
-import com.lightday.classes.system;
-import com.lightday.classes.system.SystemState;
-import com.lightday.classes.systemType;
+import com.lightday.devices.system;
+import com.lightday.devices.systemType;
+import com.lightday.devices.system.SystemState;
 
 
 public class Main {
