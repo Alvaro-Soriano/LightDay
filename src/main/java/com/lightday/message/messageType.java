@@ -1,9 +1,9 @@
 package com.lightday.message;
 
 public enum messageType {
-    ERROR("e"),
-    MESSAGE("m"),
-    WARNING("w"),
+    ERROR("E"),
+    MESSAGE("M"),
+    WARNING("W"),
     BROADCAST("B");
 
     private final String value;
