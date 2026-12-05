@@ -6,14 +6,14 @@ public enum systemType {
     GOLDSTONE("GS"),
     VOYAGER("VG");
     
-    private final String valor;
+    private final String value;
 
-    systemType(String Valor){
-        this.valor = Valor;
+    systemType(String value){
+        this.value = value;
     }
-
+    
     @Override 
     public String toString(){
-        return valor;
+        return value;
     }
 }
